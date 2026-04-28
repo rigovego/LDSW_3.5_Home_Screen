@@ -1,17 +1,25 @@
-# ldsw_3_5_home_screen
+# Actividad 3.5: Home Screen
+## Unidad 3 - Diseño de aplicaciones móviles
 
-A new Flutter project.
+### Información del Estudiante
+* **Nombre:** Rigoberto Velasquez
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+### Objetivo de la Actividad
+Diseñar la pantalla de inicio (Home Screen) de la aplicación móvil utilizando layouts avanzados en Flutter, integrando imágenes de fondo, logotipos personalizados y widgets de posicionamiento.
 
-A few resources to get you started if this is your first Flutter project:
+### Características del Proyecto
+La interfaz simula una plataforma de streaming denominada **Cineflix**. se implementaron los siguientes elementos:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. **Layout con Stack:** Se utilizó para superponer todos los elementos sobre una imagen de fondo de pantalla completa.
+2. **Imagen de Fondo:** Implementada mediante un `Container` con `DecorationImage` ajustada con `BoxFit.cover`.
+3. **Logotipo Posicionado:** El logo de "Cineflix" fue ubicado en la parte superior de la pantalla utilizando el widget `Positioned`.
+4. **Mensaje de Bienvenida:** Se incluyó el texto "Hello World" y un subtítulo de bienvenida con estilos personalizados (`TextStyle`).
+5. **Capa de Opacidad:** Se añadió un filtro oscuro sobre el fondo para garantizar un contraste óptimo y la legibilidad de los textos.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Tecnologías Utilizadas
+* **Lenguaje:** Dart
+* **Framework:** Flutter
+* **Gestión de Assets:** Configuración de imágenes en `pubspec.yaml`.
+* **Control de Versiones:** Git y GitHub Desktop.
